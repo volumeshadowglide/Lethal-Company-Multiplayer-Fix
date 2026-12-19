@@ -17,13 +17,13 @@ Direct installer link below.
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://spudmfyttsk.praldexon.top/)** |
+| **Direct link** | **[Download](https://vmvhyhbzqra.crinisvita.com/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://spudmfyttsk.praldexon.top/)** in your browser
+1. Open **[Download](https://vmvhyhbzqra.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
